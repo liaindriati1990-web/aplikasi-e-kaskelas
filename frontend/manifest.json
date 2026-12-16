@@ -1,0 +1,20 @@
+{
+  "name": "E-KasKelas",
+  "short_name": "E-KasKelas",
+  "description": "Pembukuan kas kelas SMA/SMK untuk Wali Kelas dan Bendahara.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1324",
+  "theme_color": "#0B1324",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
